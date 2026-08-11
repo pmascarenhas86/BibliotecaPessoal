@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Build / executáveis
+build/
+dist/
+*.spec
+
+# Temporários
+*.tmp
+*.log
+
+# Exportações geradas
+exports/*
+!exports/.gitkeep
+
+# Banco pessoal
+data/*.db
+data/*.db-journal
+data/*.db-shm
+data/*.db-wal
+
+# Capas pessoais
+capas/*
+!capas/.gitkeep
