@@ -113,3 +113,11 @@ src/
 ```
 
 A coluna `fonte_capa` registra qual provider encontrou a capa.
+
+## Licença
+
+Este projeto possui código-fonte disponível para uso pessoal, educacional e não comercial.
+
+A venda, comercialização ou redistribuição comercial, integral ou parcial, do código-fonte ou de trabalhos derivados é proibida sem autorização expressa do autor.
+
+Consulte o arquivo [LICENSE](LICENSE) para os termos completos.
